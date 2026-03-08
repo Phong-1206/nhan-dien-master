@@ -19,7 +19,7 @@ class ImageBase64(BaseModel):
 
 @app.get("/")
 def root():
-    return {"message": "YOLOv8 API running"}
+    return {"message": "YOLOv8 API running", "version": "2.0.0"}
 
 @app.post("/detect")
 async def detect_image(data: ImageBase64):
